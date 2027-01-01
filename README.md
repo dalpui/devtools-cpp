@@ -26,3 +26,9 @@ g++ -std=c++17 main.cpp -o devtools.exe
 ## Project Status
 
 v0.0.1 — Project initialization
+
+## Learning Objectives
+
+- Practise C++ fundamentals.
+- Explore data structures and algorithms.
+- Improve Git and GitHub workflows.
